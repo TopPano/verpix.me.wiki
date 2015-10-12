@@ -17,11 +17,11 @@ For each project, we have two types of branches:
 
 ### The main branches
 
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Main-Branches.png" alt="Image of Main Branches" width="40%" height="40%" align="right">
+
 The central repo holds two main branches with an infinite lifetime:
 * master
 * develop
-
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Main-Branches.png" alt="Image of Main Branches" width="40%" height="40%">
 
 We consider **origin/master** to be the main branch where the source code of HEAD always reflects a **production-ready state**.
 
