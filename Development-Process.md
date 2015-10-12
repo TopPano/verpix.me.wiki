@@ -2,10 +2,10 @@
 [Git Branching Model](#git-branching-model)
 
 ## Git Branching Model
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" width="60%" height="60%">
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" width="70%" height="70%">
 
 ### Decentralized but centralized repository
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Repository-Model.png" alt="Image of Repository Model" width="50%" height="50%">
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Repository-Model.png" alt="Image of Repository Model" width="60%" height="60%">
 
 Each component of the architecture will have its own project created on GitHub under organization **TopPano**. On the other hand, each project under TopPano organization is the central repository for that component.
  
@@ -21,7 +21,7 @@ The central repo holds two main branches with an infinite lifetime:
 * master
 * develop
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Main-Branches.png" alt="Image of Main Branches" width="30%" height="30%">
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Main-Branches.png" alt="Image of Main Branches" width="40%" height="40%">
 
 We consider **origin/master** to be the main branch where the source code of HEAD always reflects a **production-ready state**.
 
