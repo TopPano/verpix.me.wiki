@@ -8,6 +8,6 @@
 ![Image of Repository Model]
 (https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Repository-Model.png)
 
-The **origin** means our central "truth" repository. Each developer pulls and pushes to **origin**. But besides the centralized push-pull relationships, each developer may also pull changes from other peers to form sub teams. For example, this might be useful to work together with two or more developers on a big new feature, before pushing the work in progress to origin prematurely. In the figure above, there are subteams of Alice and Bob, Alice and David, and Clair and David.
+The **origin** means our central "truth" repository. Each developer pulls and pushes to **origin**. In some cases, for example, a big new feature that requires two or more people to work on, each developer could also pull changes from other peers to form sub teams, before pushing the work in progress to origin prematurely. In the figure above, there are subteams of Alice and Bob, Alice and David, and Clair and David.
 
-Technically, this means nothing more than that Alice has defined a Git remote, named bob, pointing to Bob’s repository, and vice versa.
+Technically, form a subteam means nothing more than that Alice has defined a Git remote, named bob, pointing to Bob’s repository, and vice versa.
