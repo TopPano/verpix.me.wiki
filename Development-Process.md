@@ -2,7 +2,7 @@
 [Git Branching Model](#git-branching-model)
 
 ## Git Branching Model
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" style="width: 10%;heigh: 10%">
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" width="10%" height="10%">
 
 ### Decentralized but centralized repository
 ![Image of Repository Model]
