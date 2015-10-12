@@ -1,5 +1,7 @@
 ##### Table of Contents
-[Git Branching Model](#git-branching-model)
+* [Git Branching Model](#git-branching-model)
+ * [Decentralized but centralized repository](#decentralized-but-centralized-repository)
+ * [The main branches](#the-main-branches)
 
 ## Git Branching Model
 <img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" width="70%" height="70%">
