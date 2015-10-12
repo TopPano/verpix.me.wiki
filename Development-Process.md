@@ -22,6 +22,9 @@ The central repo holds two main branches with an infinite lifetime:
 * master
 * develop
 
+![Image of Main Branches]
+(https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Main-Branches.png)
+
 We consider **origin/master** to be the main branch where the source code of HEAD always reflects a **production-ready state**.
 
 We consider **origin/develop** to be the main branch where the source code of HEAD always reflects a **state with the latest delivered development changes for the next release**. We would also call this the “integration branch”. This is where any automatic nightly builds are built from.
