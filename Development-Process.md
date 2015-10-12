@@ -6,5 +6,5 @@
 
 ### Decentralized but centralized repository
 ![Image of Repository Model]
-()
+(https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Repository-Model.png)
 The **origin** means our central "truth" repository. 
