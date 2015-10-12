@@ -1,5 +1,5 @@
 ##### Table of Contents
-[Git Branching Model](#git_branching_model)
+[Git Branching Model](#git-branching-model)
 
-<a name="git_brancing_model"/>
+<a name="git-brancing-model"/>
 ## Git Branching Model
