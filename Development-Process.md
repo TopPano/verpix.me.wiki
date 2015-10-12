@@ -2,3 +2,4 @@
 [Git Branching Model](#git-branching-model)
 
 ## Git Branching Model
+![Image of Git Branching Model](https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png)
