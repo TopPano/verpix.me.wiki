@@ -2,6 +2,7 @@
 * [Git Branching Model](#git-branching-model)
  * [Decentralized but centralized repository](#decentralized-but-centralized-repository)
  * [The main branches](#the-main-branches)
+ * [Supporting branches(#supporting-branches)
 
 ## Git Branching Model
 <img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" width="70%" height="70%">
@@ -15,7 +16,7 @@ In the figure above, the **origin** means our central "truth" repository for the
 
 For each project, we have two types of branches:
 * the main branches
-* the supporting branches
+* supporting branches
 
 ### The main branches
 
@@ -32,3 +33,5 @@ We consider **origin/develop** to be the main branch where the source code of HE
 When the source code in the develop branch reaches a stable point and is ready to be released, all of the changes should be merged back into master somehow and then tagged with a release number. How this is done in detail will be discussed further on.
 
 Therefore, each time when changes are merged back into master, this is a new production release by definition. We tend to be very strict at this, so that theoretically, we could use a Git hook script to automatically build and roll-out our software to our production servers everytime there was a commit on master.
+
+### Supporting branches
