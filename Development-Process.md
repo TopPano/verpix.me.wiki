@@ -7,4 +7,5 @@
 ### Decentralized but centralized repository
 ![Image of Repository Model]
 (https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Repository-Model.png)
-The **origin** means our central "truth" repository. 
+
+The **origin** means our central "truth" repository. Each developer pulls and pushes to **origin**. But besides the centralized push-pull relationships, each developer may also pull changes from other peers to form sub teams. For example, this might be useful to work together with two or more developers on a big new feature, before pushing the work in progress to origin prematurely. In the figure above, there are subteams of Alice and Bob, Alice and David, and Clair and David.
