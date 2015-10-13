@@ -87,6 +87,14 @@ $ git checkout -b myfeature develop
 Switched to a new branch "myfeature"
 ```
 
+or if you were using git-flow:
+
+```bash
+$ git flow feature start myfeature
+```
+
+This creates a new branch: *feature/myfeature*. Commits are then made to this branch as normal.
+
 ##### *Incorporating a finished feature on develop*
 
 Finished features may be merged into the **develop** branch definitely add them to the upcoming release:
@@ -107,6 +115,14 @@ The **--no-ff** flag causes the merge to always create a new commit object, even
 <img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/--no-ff.png" alt="Image of Merging with flag --no-ff" width="70%" height="70%"  align="middle">
 
 In the latter case, it is impossible to see from the Git history which of the commit objects together have implemented a feature—you would have to manually read all the log messages. Reverting a whole feature (i.e. a group of commits), is a true headache in the latter situation, whereas it is easily done if the --no-ff flag was used.
+
+If you were using git-flow:
+
+```bash
+$ git flow feature finish myfeature
+```
+
+This merges code into **develop** and deletes the *feature/myfeature* branch.
 
 #### Release branches
 
@@ -146,6 +162,13 @@ After creating a new branch and switching to it, we bump the version number. Her
 
 This new branch may exist there for a while, until the release may be rolled out definitely. During that time, bug fixes may be applied in this branch (rather than on the develop branch). Adding large new features here is strictly PROHIBITED. They must be merged into develop, and therefore, wait for the next big release.
 
+If you were using git-flow:
+
+```bash
+$ git flow release start 1.2
+```
+
+This will create a *release/1.2* branch from **develop**.
 
 ##### *Finishing a release branch*
 
@@ -182,6 +205,14 @@ Now we are really done and the release branch may be removed, since we don't nee
 $ git branch -d release-1.2
 Deleted branch release-1.2 (was ff452fe).
 ```
+
+If you were using git-flow:
+
+```bash
+$ git flow release finish 1.2
+```
+
+This merges your *release/1.2* changes back into both **master** and **develop**.
 
 #### Hotfix branches
 
@@ -227,6 +258,12 @@ $ git commit -m "Fixed severe production problem"
 5 files changed, 32 insertions(+), 17 deletions(-)
 ```
 
+If you were using git-flow:
+
+```bash
+$ git flow hotfix start 1.2.1
+```
+
 ##### *Finishing a hotfix branch*
 
 When finished, the bugfix needs to be merged back into **master**, but also needs to be merged back into **develop**, in order to safeguard that the bugfix is included in the next release as well. This is completely similar to how release branches are finished.
@@ -262,6 +299,14 @@ Finally, remove the temporary branch:
 $ git branch -d hotfix-1.2.1
 Deleted branch hotfix-1.2.1 (was abbe5d6).
 ```
+
+If you were using git-flow:
+
+```bash
+$ git flow hotfix finish 1.2.1
+```
+
+This, like a release branch (since it essentially is a type of release branch), commits the changes to both **master** and **develop**.
 
 ### Reference
 * [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
