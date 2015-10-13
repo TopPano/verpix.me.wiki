@@ -2,4 +2,4 @@
 * [[Architecture Overview]]
 
 ### Development
-* [[Development Process]]
+* [[Git Branching Model]]
