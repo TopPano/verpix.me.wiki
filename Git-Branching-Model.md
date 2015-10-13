@@ -12,6 +12,7 @@
   * [Hotfix branches](#hotfix-branches)
     * [Creating a hotfix branch](#creating-a-hotfix-branch)
     * [Finishing a hotfix branch](#finishing-a-hotfix-branch)
+* [Reference](#reference)
 
 ### An overview of Git branching model
 
