@@ -1,8 +1,17 @@
 ##### Table of Contents
-* [Git Branching Model](#git-branching-model)
- * [Decentralized but centralized repository](#decentralized-but-centralized-repository)
- * [The main branches](#the-main-branches)
- * [Supporting branches](#supporting-branches)
+* [An overview of Git branching model](#git-branching-model)
+* [Decentralized but centralized repository](#decentralized-but-centralized-repository)
+* [The main branches](#the-main-branches)
+* [Supporting branches](#supporting-branches)
+ * [Feature branches](#feature-branches)
+  * [Creating a feature branch](#creating-a-feature-branch)
+  * [Incorporating a finished feature on develop](#incorporating-a-finished-feature-on-develop)
+ * [Release branches](#release-branches)
+  * [Creating a release branch](#creating-a-release-branch)
+  * [Finishing a release branch](#finishing-a-release-branch)
+ * [Hotfix branches](#hotfix-branches)
+  * [Creating a hotfix branch](#creating-a-hotfix-branch)
+  * [Finishing a hotfix branch](#finishing-a-hotfix-branch)
 
 ### An overview of Git branching model
 
