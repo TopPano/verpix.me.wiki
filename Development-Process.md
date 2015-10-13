@@ -49,7 +49,7 @@ By no means are these branches “special” from a technical perspective. The b
 
 #### Feature branches
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Feature-Branches.png" alt="Image of Feature Branches" width="40%" height="40%" align="right">
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Feature-Branches.png" alt="Image of Feature Branches" width="30%" height="30%" align="right">
 
 May branch off from:
 
@@ -93,7 +93,7 @@ $ git push origin develop
 
 The **--no-ff** flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature. Compare:
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/--no-ff.png" alt="Image of Merging with flag --no-ff" width="40%" height="40%">
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/--no-ff.png" alt="Image of Merging with flag --no-ff" width="60%" height="60%"  align="center">
 
 In the latter case, it is impossible to see from the Git history which of the commit objects together have implemented a feature—you would have to manually read all the log messages. Reverting a whole feature (i.e. a group of commits), is a true headache in the latter situation, whereas it is easily done if the --no-ff flag was used.
 
@@ -174,7 +174,7 @@ Deleted branch release-1.2 (was ff452fe).
 
 #### Hotfix branches
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Hotfix-Branches.png" alt="Image of Hotfix Branches" width="40%" height="40%">
+<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Hotfix-Branches.png" alt="Image of Hotfix Branches" width="40%" height="40%" align="right">
 
 May branch off from:
 
