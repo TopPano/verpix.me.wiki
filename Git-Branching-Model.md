@@ -1,5 +1,5 @@
 ##### Table of Contents
-* [An overview of Git branching model](#git-branching-model)
+* [An overview of Git branching model](#an-overview-of-git-branching-model)
 * [Decentralized but centralized repository](#decentralized-but-centralized-repository)
 * [The main branches](#the-main-branches)
 * [Supporting branches](#supporting-branches)
