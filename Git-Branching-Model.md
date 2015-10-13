@@ -263,5 +263,5 @@ Deleted branch hotfix-1.2.1 (was abbe5d6).
 ```
 
 ### Reference
-* http://nvie.com/posts/a-successful-git-branching-model/
-* https://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/
+* [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+* [Open sourcing a Python project the right way](https://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/)
