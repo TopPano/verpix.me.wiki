@@ -261,3 +261,7 @@ Finally, remove the temporary branch:
 $ git branch -d hotfix-1.2.1
 Deleted branch hotfix-1.2.1 (was abbe5d6).
 ```
+
+### Reference
+* http://nvie.com/posts/a-successful-git-branching-model/
+* https://www.jeffknupp.com/blog/2013/08/16/open-sourcing-a-python-project-the-right-way/
