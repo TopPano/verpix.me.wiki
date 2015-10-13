@@ -4,7 +4,8 @@
  * [The main branches](#the-main-branches)
  * [Supporting branches](#supporting-branches)
 
-## Git Branching Model
+### An overview of Git branching model
+
 <img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" width="70%" height="70%" align="middle">
 
 ### Decentralized but centralized repository
