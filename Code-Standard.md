@@ -1,10 +1,15 @@
 ### Project Layout
 
+Language/Framework     | Style Guide   | Tools
+------------ | ------------- | -------------
+React.js | [React Starter Kit](https://github.com/kriasoft/react-starter-kit) | <ul><li>[Yeoman](http://yeoman.io/): react-fullstack</li></ul>
+
 ### Coding Style
 
-Language     | Style Guide   | Tools
+Language/Framework     | Style Guide   | Tools
 ------------ | ------------- | -------------
 Python | [PEP8](https://www.python.org/dev/peps/pep-0008/) | <ul><li>Vim: [python-mode](https://github.com/klen/python-mode)</li></ul>
+React.js | [React Style Guide](https://github.com/kriasoft/react-starter-kit/blob/master/docs/react-style-guide.md) | TBD.
 
 ### Lint (Static Analysis) Tools
 
