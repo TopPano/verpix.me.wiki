@@ -7,6 +7,7 @@
 #### C/C++ Projects
 
 * [Clang Static Analyzer](http://clang-analyzer.llvm.org/)
+* [OCLint](http://oclint.org/)
 
 #### Node.js Projects
 
