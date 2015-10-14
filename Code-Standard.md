@@ -10,6 +10,7 @@ Language/Framework     | Style Guide   | Tools
 ------------ | ------------- | -------------
 Python | [PEP8](https://www.python.org/dev/peps/pep-0008/) | <ul><li>Vim: [python-mode](https://github.com/klen/python-mode)</li></ul>
 React.js | [React Style Guide](https://github.com/kriasoft/react-starter-kit/blob/master/docs/react-style-guide.md) | TBD.
+Node.js | <ul><li>[Felix's Node.js Style Guide](https://github.com/felixge/node-style-guide)</li><li>[Google's Javascript Style Guide](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)</li></ul> | TBD.
 
 ### Lint (Static Analysis) Tools
 
