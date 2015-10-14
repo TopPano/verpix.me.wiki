@@ -2,6 +2,10 @@
 
 ### Coding Style
 
+Language     | Style Guide   | Tools
+------------ | ------------- | -------------
+Python | [PEP8](https://www.python.org/dev/peps/pep-0008/) | <ul><li>Vim: [python-mode](https://github.com/klen/python-mode)</li></ul>
+
 ### Lint (Static Analysis) Tools
 
 Language | Tools
