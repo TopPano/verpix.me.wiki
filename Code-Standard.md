@@ -2,12 +2,14 @@
 
 ### Coding Style
 
-### Linting Tools
-
-### Static Code Analysis Tools
+### Lint (Static Analysis) Tools
 
 #### C/C++ Projects
 
 * [Clang Static Analyzer](http://clang-analyzer.llvm.org/)
+
+#### Node.js Projects
+
+* [JSLint](https://github.com/reid/node-jslint)
 
 ### Dynamic Code Analysis Tools
