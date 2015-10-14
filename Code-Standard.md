@@ -13,3 +13,7 @@
 * [JSLint](https://github.com/reid/node-jslint)
 
 ### Dynamic Code Analysis Tools
+
+#### C/C++ Projects
+
+* [Valgrind](http://valgrind.org/)
