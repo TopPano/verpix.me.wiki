@@ -2,7 +2,7 @@
 
 Language/Framework     | Style Guide   | Tools
 ------------ | ------------- | -------------
-React.js | [React Starter Kit](https://github.com/kriasoft/react-starter-kit) | <ul><li>[Yeoman](http://yeoman.io/): react-fullstack</li></ul>
+React.js | [React Starter Kit](https://github.com/kriasoft/react-starter-kit) | [Yeoman](http://yeoman.io/): react-fullstack
 
 ### Coding Style
 
