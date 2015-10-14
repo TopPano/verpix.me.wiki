@@ -4,21 +4,16 @@
 
 ### Lint (Static Analysis) Tools
 
-#### C/C++ Projects
-
-* [Clang Static Analyzer](http://clang-analyzer.llvm.org/)
-* [OCLint](http://oclint.org/)
-
-#### Node.js Projects
-
-* [JSLint](https://github.com/reid/node-jslint)
+Language | Tools
+------------ | -------------
+C/C++ | [Clang](http://clang-analyzer.llvm.org/)
+Node.js | [JSLint](https://github.com/reid/node-jslint)
+Object-C | [OCLint](http://oclint.org/)
 
 ### Dynamic Code Analysis Tools
 
-#### C/C++ Projects
-
-* [Valgrind](http://valgrind.org/)
-
-#### Node.js Projects
-
-* [jalangi](https://www.eecs.berkeley.edu/~gongliang13/jalangi_ff/index.html)
+Language | Tools
+------------ | -------------
+C/C++ | [Valgrind](http://valgrind.org/)
+Node.js | [jalangi](https://www.eecs.berkeley.edu/~gongliang13/jalangi_ff/index.html)
+Object-C | TBD.
