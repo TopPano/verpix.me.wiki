@@ -4,7 +4,13 @@ Each repository under TopPano organization is consider as the central repository
 
 1. Fork the project from Truth repo that you want to work on, please **DO NOT** clone the project directly. After forking the project, you will have a copy of the Truth repo under your personal GitHub account.
 2. Clone the forked repository to your local workstation.
-3. In your cloned repository, set a remote target to the Truth repo named **upstream**. This remote target is used for synchronizing with Truth repo. You can follow the command below to create the remote target:
+
+  ```bash
+  $ cd $WORKSPACE
+  $ git clone https://github.com/<YOUR_GITHUB_NAME>/<PROJECT_NAME>.git
+  ```
+
+3. In your cloned repository, set a remote target to the Truth repo named **upstream**. This remote target is used for synchronizing with Truth repo.
 
   ```bash
   $ git remote add upstream https://github.com/TopPano/<PROJECT_NAME>.git
@@ -12,7 +18,7 @@ Each repository under TopPano organization is consider as the central repository
 
 4. Then you are free to make changes to your cloned repository. To contribute to Truth repo, please follow the [Process of Developing a New Feature](#process-of-developing-a-new-feature).
 
-
+The following figure shows the relationships between Truth repo and repositories you created by fork and clone:
 
 <img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Repository-Hierarchy.png" alt="Image of Git Repository Hierarchy" width="60%" height="60%">
 
