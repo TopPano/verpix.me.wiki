@@ -3,10 +3,11 @@
 * [[Service Infrastructure Overview]]
 
 ### Development
-* [[Git Branching Model]]
 * [[Development Process]]
+* [[Git Branching Model]]
 * [[Code Standard]]
+* [[Pull Request Guide]]
 
 ### Project Management
 * [[User Story Guide]]
-* [[Pull Request Guide]]
+
