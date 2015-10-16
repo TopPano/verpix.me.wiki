@@ -7,7 +7,7 @@ Each repository under TopPano organization is consider as the central repository
 3. In your cloned repository, set a remote target to the Truth repo named **upstream**. This remote target is used for synchronizing with Truth repo. You can follow the command below to create the remote target:
 
   ```bash
-  $ git remote add upstream https://github.com//<PROJECT_NAME>.git
+  $ git remote add upstream https://github.com/TopPano/<PROJECT_NAME>.git
   ```
 
 4. Then you are free to make changes to your cloned repository. To contribute to Truth repo, please follow the [Process of Developing a New Feature](#process-of-developing-a-new-feature).
