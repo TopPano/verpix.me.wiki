@@ -102,7 +102,7 @@ Finished features may be merged into the **develop** branch definitely add them 
 ```bash
 $ git checkout develop
 Switched to branch "develop"
-$ get merge --no-ff myfeature
+$ git merge --no-ff myfeature
 Updating ea1b82a..05e9557
 (Summary of changes)
 $ git branch -d myfeature
