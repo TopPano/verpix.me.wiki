@@ -216,7 +216,7 @@ This merges your *release/1.2* changes back into both **master** and **develop**
 
 #### Hotfix branches
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Hotfix-Branches.png" alt="Image of Hotfix Branches" width="40%" height="40%" align="right">
+<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Hotfix-Branches.png?token=ADll-PXFX4Bdl_HbddsHxoAniMRq-Y1jks5WYGbjwA%3D%3D" alt="Image of Hotfix Branches" width="40%" height="40%" align="right">
 
 May branch off from:
 
