@@ -31,7 +31,7 @@ For each project, we have two types of branches:
 
 ### The main branches
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Main-Branches.png" alt="Image of Main Branches" width="40%" height="40%" align="right">
+<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Main-Branches.png?token=ADll-DpysTZvKKy7KDfG7lFy1OHTFZmtks5WYGT4wA%3D%3D" alt="Image of Main Branches" width="40%" height="40%" align="right">
 
 The central repo holds two main branches with an infinite lifetime:
 * master
