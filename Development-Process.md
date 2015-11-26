@@ -24,4 +24,4 @@ The following figure shows the relationships between Truth repo and repositories
 
 ### Process of Developing a New Feature
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Development-Process.png" alt="Image of Development Process for Feature">
+<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Development-Process.png?token=ADll-NhPXiTJkgmMl10I7Z704jniTHonks5WYGD3wA%3D%3D" alt="Image of Development Process for Feature">
