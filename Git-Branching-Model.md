@@ -19,7 +19,7 @@
 <img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Git-Branching-Model.png?token=ADll-OFacDbRuXt6qNH4xr71JGdbtSjLks5WYGOewA%3D%3D" alt="Image of Git Branching Model" width="70%" height="70%" align="middle">
 
 ### Decentralized but centralized repository
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Repository-Model.png" alt="Image of Repository Model" width="60%" height="60%" align="middle">
+<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Repository-Model.png?token=ADll-FO7BEZucBngHRiFqRbiHgnhU7bmks5WYGS_wA%3D%3D" alt="Image of Repository Model" width="60%" height="60%" align="middle">
 
 Each component of the architecture will have its own project created on GitHub under organization **TopPano**. On the other hand, each project under TopPano organization is the central repository for that component.
  
