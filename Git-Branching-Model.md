@@ -112,7 +112,7 @@ $ git push origin develop
 
 The **--no-ff** flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature. Compare:
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/--no-ff.png" alt="Image of Merging with flag --no-ff" width="70%" height="70%"  align="middle">
+<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/--no-ff.png?token=ADll-IRGde7paeYhLxdr3Y-jMU3zvoVwks5WYGVzwA%3D%3D" alt="Image of Merging with flag --no-ff" width="70%" height="70%"  align="middle">
 
 In the latter case, it is impossible to see from the Git history which of the commit objects together have implemented a feature—you would have to manually read all the log messages. Reverting a whole feature (i.e. a group of commits), is a true headache in the latter situation, whereas it is easily done if the --no-ff flag was used.
 
