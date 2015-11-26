@@ -60,7 +60,7 @@ By no means are these branches “special” from a technical perspective. The b
 
 #### Feature branches
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Feature-Branches.png" alt="Image of Feature Branches" width="25%" height="25%" align="right">
+<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Feature-Branches.png?token=ADll-JWbouEFLs_BkFZko9gwQ8VBeC3Oks5WYGU5wA%3D%3D" alt="Image of Feature Branches" width="25%" height="25%" align="right">
 
 May branch off from:
 
