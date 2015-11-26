@@ -20,7 +20,7 @@ Each repository under TopPano organization is consider as the central repository
 
 The following figure shows the relationships between Truth repo and repositories you created by fork and clone:
 
-<img src="https://raw.githubusercontent.com/weitingchou/toppano.com/master/docs/images/Git-Repository-Hierarchy.png" alt="Image of Git Repository Hierarchy" width="60%" height="60%">
+<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Git-Repository-Hierarchy.png?token=ADll-Eo6svlf3cDNqzU6eyp1aSi2A81_ks5WYF5jwA%3D%3D" width="60%" height="60%">
 
 ### Process of Developing a New Feature
 
