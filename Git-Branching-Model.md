@@ -16,10 +16,10 @@
 
 ### An overview of Git branching model
 
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Git-Branching-Model.png?token=ADll-OFacDbRuXt6qNH4xr71JGdbtSjLks5WYGOewA%3D%3D" alt="Image of Git Branching Model" width="70%" height="70%" align="middle">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/Git-Branching-Model.png" alt="Image of Git Branching Model" width="70%" height="70%" align="middle">
 
 ### Decentralized but centralized repository
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Repository-Model.png?token=ADll-FO7BEZucBngHRiFqRbiHgnhU7bmks5WYGS_wA%3D%3D" alt="Image of Repository Model" width="60%" height="60%" align="middle">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/Repository-Model.png" alt="Image of Repository Model" width="60%" height="60%" align="middle">
 
 Each component of the architecture will have its own project created on GitHub under organization **TopPano**. On the other hand, each project under TopPano organization is the central repository for that component.
  
@@ -31,7 +31,7 @@ For each project, we have two types of branches:
 
 ### The main branches
 
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Main-Branches.png?token=ADll-DpysTZvKKy7KDfG7lFy1OHTFZmtks5WYGT4wA%3D%3D" alt="Image of Main Branches" width="40%" height="40%" align="right">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/Main-Branches.png" alt="Image of Main Branches" width="40%" height="40%" align="right">
 
 The central repo holds two main branches with an infinite lifetime:
 * master
@@ -60,7 +60,7 @@ By no means are these branches “special” from a technical perspective. The b
 
 #### Feature branches
 
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Feature-Branches.png?token=ADll-JWbouEFLs_BkFZko9gwQ8VBeC3Oks5WYGU5wA%3D%3D" alt="Image of Feature Branches" width="25%" height="25%" align="right">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/Feature-Branches.png" alt="Image of Feature Branches" width="25%" height="25%" align="right">
 
 May branch off from:
 
@@ -112,7 +112,7 @@ $ git push origin develop
 
 The **--no-ff** flag causes the merge to always create a new commit object, even if the merge could be performed with a fast-forward. This avoids losing information about the historical existence of a feature branch and groups together all commits that together added the feature. Compare:
 
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/--no-ff.png?token=ADll-IRGde7paeYhLxdr3Y-jMU3zvoVwks5WYGVzwA%3D%3D" alt="Image of Merging with flag --no-ff" width="70%" height="70%"  align="middle">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/--no-ff.png" alt="Image of Merging with flag --no-ff" width="70%" height="70%"  align="middle">
 
 In the latter case, it is impossible to see from the Git history which of the commit objects together have implemented a feature—you would have to manually read all the log messages. Reverting a whole feature (i.e. a group of commits), is a true headache in the latter situation, whereas it is easily done if the --no-ff flag was used.
 
@@ -216,7 +216,7 @@ This merges your *release/1.2* changes back into both **master** and **develop**
 
 #### Hotfix branches
 
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Hotfix-Branches.png?token=ADll-PXFX4Bdl_HbddsHxoAniMRq-Y1jks5WYGbjwA%3D%3D" alt="Image of Hotfix Branches" width="40%" height="40%" align="right">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/Hotfix-Branches.png" alt="Image of Hotfix Branches" width="40%" height="40%" align="right">
 
 May branch off from:
 
