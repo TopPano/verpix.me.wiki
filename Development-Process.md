@@ -20,8 +20,8 @@ Each repository under TopPano organization is consider as the central repository
 
 The following figure shows the relationships between Truth repo and repositories you created by fork and clone:
 
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Git-Repository-Hierarchy.png?token=ADll-Eo6svlf3cDNqzU6eyp1aSi2A81_ks5WYF5jwA%3D%3D" width="60%" height="60%">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/Git-Repository-Hierarchy.png" width="60%" height="60%">
 
 ### Process of Developing a New Feature
 
-<img src="https://raw.githubusercontent.com/TopPano/toppano.in/master/docs/images/Development-Process.png?token=ADll-NhPXiTJkgmMl10I7Z704jniTHonks5WYGD3wA%3D%3D" alt="Image of Development Process for Feature">
+<img src="https://github.com/TopPano/verpix.me/blob/master/docs/images/Development-Process.png" alt="Image of Development Process for Feature">
